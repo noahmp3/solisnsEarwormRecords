@@ -1,0 +1,190 @@
+/* GLOBAL SETTINGS */
+html {
+  scroll-behavior: smooth;
+}
+
+section, header {
+  scroll-margin-top: 80px;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #b5b5b5;
+  color: #111;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #111;
+}
+
+.navbar-brand, 
+.nav-link {
+  color: #f5f5f5 !important;
+}
+
+.nav-link:hover {
+  color: lab(51.83% 66.35 33.88) !important;
+}
+
+.hero-content {
+  background-color: rgba(0, 0, 0, 0.75);
+}
+
+.hero-section {
+  background-attachment: fixed;   /* enables parallax scrolling */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* BUTTONS */
+.btn-custom {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  transition: background 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #d62828;
+}
+
+.about-section {
+  background-color: #f8f9fa;
+  color: #111;
+  padding: 5rem 0;
+}
+
+.about-text {
+  max-width: 700px;
+}
+
+.releases-section {
+  background-color: #111;
+  padding: 5rem 0;
+
+}
+
+.events-section {
+  background-color: #f8f9fa;
+  padding: 5rem 0;
+}
+
+
+.contact-section {
+  background-color: #222;
+  padding: 5rem 0;
+}
+
+footer {
+  background-color: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.events-section img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+  cursor: pointer;
+}
+
+/* Hover effect: zoom in slightly, brighten, and add soft shadow */
+.events-section img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+.navbar {
+  background-color: #111;
+}
+
+.navbar-brand img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.navbar-brand span {
+  font-size: 1.25rem;
+  color: #f5f5f5;
+}
+
+.navbar-brand span:hover {
+  color: #e63946; /* your brand red */
+  transition: color 0.3s ease;
+}
+
+
+.decades-section {
+  background: #5d5b5b;
+  padding: 80px 0;
+}
+
+.decade-card {
+  background: rgba(65, 61, 61, 0.06);
+  border: 1px solid rgba(111, 109, 109, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.decade-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.4);
+}
+
+.decade-card {
+  background-color: #1c1c1c;
+}
+
+.reviews-section {
+  background: #000000;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.review-wrapper {
+  position: relative;
+  height: 90px; 
+}
+
+.review {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  animation: reviewFade 16s infinite;
+}
+
+.review:nth-child(1) { animation-delay: 0s; }
+.review:nth-child(2) { animation-delay: 4s; }
+.review:nth-child(3) { animation-delay: 8s; }
+.review:nth-child(4) { animation-delay: 12s; }
+
+.quote {
+  font-size: 1.6rem;
+  font-style: italic;
+  margin-bottom: 6px;
+}
+
+.author {
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+@keyframes reviewFade {
+  0%   { opacity: 0; }
+  10%  { opacity: 1; }
+  25%  { opacity: 1; }
+  35%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+.quote {
+  text-shadow: 0 0 8px rgba(255,255,255,0.12);
+}
+
+.quote {
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+}

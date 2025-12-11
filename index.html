@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Record Shop">
+    <meta name="author" content="Noah Solis">
+    <title>Earworm Records</title>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+
+   <!-- Bootstrap v5.3.7 -->
+   <!-- LOAD BOOTSTRAP CSS - DO NOT DELETE -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">        
+   <!-- END LOADING BOOTSTRAP CSS -->
+    
+   <!-- Custom styles - add your own CSS to this stylesheet -->
+    <link href="style.css" rel="stylesheet">
+  </head>
+    <body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="70" tabindex="0">
+
+      
+
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top navbar-dark">
+  <div class="container">
+    <!-- LOGO + BRAND NAME -->
+    <a class="navbar-brand d-flex align-items-center fw-bold" href="#home">
+      <img src="images/Earworm logo.png" alt="Earworm Records logo" width="40" height="40" class="me-2">
+      <span>Earworm Records</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="navbarNav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#releases">Popular Artists</a></li>
+        <li class="nav-item"><a class="nav-link" href="#decades">Decades</a></li>
+       <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="home" 
+  class="vh-100 d-flex align-items-center justify-content-center text-center text-light hero-section"
+  style="background-image: url('images/herobackground.jpg');">
+  
+  <div class="hero-content p-5 rounded-3">
+    <h1 class="display-4 fw-bold">Vinyl Lives Here.</h1>
+    <p class="lead mb-4">Rediscover your favorite sounds on wax</p>
+    <a href="#releases" class="btn btn-custom btn-lg">Browse Collection</a>
+  </div>
+
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="text-center about-section">
+  <div class="container">
+    <h2 class="fw-bold mb-4">About Earworm Records</h2>
+    <p class="lead mx-auto about-text">
+      Founded in 2023, Earworm Records celebrates music’s timeless beauty. 
+      We curate collections for dreamers, collectors, and analog enthusiasts who love the crackle of real vinyl.
+    </p>
+    <img src="images/EarwormHQ.jpg" class="img-fluid rounded mt-4" alt="Record Store Interior">
+  </div>
+</section>
+
+
+<!-- POPULAR ARTISTS -->
+<section id="releases" class="text-light releases-section">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Popular Artists</h2>
+ <p class="lead mx-auto about-text">
+      Modern artists, classic format — the best of both worlds.
+    </p>    <div id="releaseCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active"><img src="images/Clipse.jpg" class="d-block w-100 rounded" alt="Release 1"></div>
+        <div class="carousel-item"><img src="images/travis$$.jpg" class="d-block w-100 rounded" alt="Release 2"></div>
+        <div class="carousel-item"><img src="images/joeybadd.jpg" class="d-block w-100 rounded" alt="Release 3"></div>
+        <div class="carousel-item"><img src="images/drizzz.jpg" class="d-block w-100 rounded" alt="Release 4"></div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#releaseCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#releaseCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- DECADES -->
+<section id="decades" class="decades-section text-center text-light">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Browse by Decade</h2>
+    <p class="lead mb-5">Discover the sounds that shaped each generation.</p>
+
+    <div class="row g-4">
+
+     
+      <div class="col-md-3">
+        <div class="decade-card p-3 rounded">
+          <img src="images/70smusicc.png" class="img-fluid rounded mb-3" alt="70s Vinyl Era">
+          <h4 class="fw-bold">1970s</h4>
+          <p class="small">Warm grooves, funk foundations, and records built to last.</p>
+        </div>
+      </div>
+
+   
+      <div class="col-md-3">
+        <div class="decade-card p-3 rounded">
+          <img src="images/80smusicc.png" class="img-fluid rounded mb-3" alt="80s Vinyl Era">
+          <h4 class="fw-bold">1980s</h4>
+          <p class="small">Synths, drum machines, and fearless sonic experimentation.</p>
+        </div>
+      </div>
+
+   
+      <div class="col-md-3">
+        <div class="decade-card p-3 rounded">
+          <img src="images/90smusicc.png" class="img-fluid rounded mb-3" alt="90s Vinyl Era">
+          <h4 class="fw-bold">1990s</h4>
+          <p class="small">Raw expression, golden-era hip-hop, and underground energy.</p>
+        </div>
+      </div>
+
+    
+      <div class="col-md-3">
+        <div class="decade-card p-3 rounded">
+          <img src="images/00smusicc.png" class="img-fluid rounded mb-3" alt="2000s Vinyl Era">
+          <h4 class="fw-bold">2000s</h4>
+          <p class="small">Genre-blending sounds in a rapidly digital world.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="reviews-section text-light text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Don’t Take It From Us</h2>
+
+    <div class="review-wrapper">
+      
+      <div class="review">
+        <p class="quote">“Hands down the best vinyl selection in town.”</p>
+        <span class="author">— Local DJ</span>
+      </div>
+
+      <div class="review">
+        <p class="quote">“This place made me fall in love with records again.”</p>
+        <span class="author">— Longtime Collector</span>
+      </div>
+
+      <div class="review">
+        <p class="quote">“You can feel the care put into every crate.”</p>
+        <span class="author">— Music Enthusiast</span>
+      </div>
+
+      <div class="review">
+        <p class="quote">“It’s not just a record store—it’s a community.”</p>
+        <span class="author">— Harrisonburg Native</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- EVENTS -->
+<section id="events" class="events-section text-dark">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Upcoming Events</h2>
+    <p class="lead mb-5">Join us for listening parties, vinyl swaps, and live DJ sets.</p>
+      <div class="row g-4">
+        <div class="col-md-4"><img src="images/vinylswap.jpeg" class="img-fluid rounded" alt="Event 1"><h5 class="mt-3">Vinyl Swap Saturday</h5></div>
+        <div class="col-md-4"><img src="images/listeningpartynew.jpg" class="img-fluid rounded" alt="Event 2"><h5 class="mt-3">Indie Listening Night</h5></div>
+        <div class="col-md-4"><img src="images/newkay.jpg" class="img-fluid rounded" alt="Event 3"><h5 class="mt-3">Tomorrow's DJ Set: Kaytranada</h5></div>
+      </div>
+    </div>
+  </section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section text-light">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Contact Us</h2>
+    <p class="lead mb-4">Have any questions? Curious if we have a particular album? Let’s connect.</p>
+    <a href="mailto:info@earwormrecords.com" class="btn btn-custom btn-lg">Email Us</a>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="py-3 bg-dark text-center text-light">
+  <small>© 2025 Earworm Records • Built by Noah Solis</small>
+</footer>
+
+ 
+<!-- LOAD BOOTSTRAP 5.3.7 JAVASCRIPT - DO NOT DELETE -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<!-- END LOADING BOOTSTRAP JAVASCRIPT -->
+      
+  </body>
+</html>
